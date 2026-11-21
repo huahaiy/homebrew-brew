@@ -5,10 +5,10 @@ class Datalevin < Formula
   license "EPL-1.0"
 
   if OS.linux?
-    url "https://github.com/datalevin/datalevin/releases/download/${VERSION}/dtlv-${VERSION}-ubuntu-22.04-amd64.zip"
+    url "https://github.com/datalevin/datalevin/releases/download/${VERSION}/dtlv-${VERSION}-linux-amd64.zip"
     sha256 "${LINUX_SHA}"
   else
-    url "https://github.com/datalevin/datalevin/releases/download/${VERSION}/dtlv-${VERSION}-macos-14-aarch64.zip"
+    url "https://github.com/datalevin/datalevin/releases/download/${VERSION}/dtlv-${VERSION}-macos-aarch64.zip"
     sha256 "${MACOS_AARCH64_SHA}"
   end
 

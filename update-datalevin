@@ -1,12 +1,14 @@
 #!/usr/bin/env /bin/bash
 
+set -e
+
 version=$(curl --silent "https://api.github.com/repos/datalevin/datalevin/releases/latest" | jq -r '.tag_name')
 
-wget https://github.com/datalevin/datalevin/releases/download/$version/dtlv-$version-ubuntu-22.04-amd64.zip
-wget https://github.com/datalevin/datalevin/releases/download/$version/dtlv-$version-macos-14-aarch64.zip
+wget https://github.com/datalevin/datalevin/releases/download/$version/dtlv-$version-linux-amd64.zip
+wget https://github.com/datalevin/datalevin/releases/download/$version/dtlv-$version-macos-aarch64.zip
 
-linux="dtlv-$version-ubuntu-22.04-amd64.zip"
-macos_aarch64="dtlv-$version-macos-14-aarch64.zip"
+linux="dtlv-$version-linux-amd64.zip"
+macos_aarch64="dtlv-$version-macos-aarch64.zip"
 
 linux_sha=$(sha256sum "$linux" | cut -f 1 -d " ")
 macos_aarch64_sha=$(sha256sum "$macos_aarch64" | cut -f 1 -d " ")
