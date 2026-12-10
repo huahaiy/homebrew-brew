@@ -1,15 +1,15 @@
 class Datalevin < Formula
   desc "Simple, fast and versatile Datalog database"
   homepage "https://github.com/datalevin/datalevin"
-  version "1.2.11"
+  version "1.2.12"
   license "EPL-1.0"
 
   if OS.linux?
-    url "https://github.com/datalevin/datalevin/releases/download/1.2.11/dtlv-1.2.11-linux-amd64.zip"
-    sha256 "bbca10326690b5b1b2f7fa9a83892c3412629332626191d4b57641bb1e60d410"
+    url "https://github.com/datalevin/datalevin/releases/download/1.2.12/dtlv-1.2.12-linux-amd64.zip"
+    sha256 "9ff5ac0a47e43eb290bfc0336d322981bd5ffaee6ce76480e368b304908976d5"
   else
-    url "https://github.com/datalevin/datalevin/releases/download/1.2.11/dtlv-1.2.11-macos-aarch64.zip"
-    sha256 "8ecf864192c9fb39011f0f35b61aa4c7fe7b0ec05819338ae03b7c364383fee9"
+    url "https://github.com/datalevin/datalevin/releases/download/1.2.12/dtlv-1.2.12-macos-aarch64.zip"
+    sha256 "c906cac3394e48c349cd9d39c92acadc33e2a30e31034411f1bcac4b47c856be"
   end
 
   def install
